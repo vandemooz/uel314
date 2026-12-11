@@ -1,5 +1,12 @@
-// code repris de la ressource de cours : https://blog.postman.com/how-to-create-a-rest-api-with-node-js-and-express/#step-3-create-a-basic-server
+/*
+*
+* code repris de la ressource de cours : https://blog.postman.com/how-to-create-a-rest-api-with-node-js-and-express/#step-3-create-a-basic-server et enrichi par mes recherches
+* 
+*/
+
+require('dotenv').config();
 const express = require('express');
+const routes = require('./routes/routes');
 const app = express();
 
 app.use(express.json());
@@ -10,6 +17,9 @@ app.get('/status', (req, res) => {
     timestamp: new Date().toISOString()
   });
 });
+
+//Pour utiliser les routes 
+app.use(routes);
 
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
