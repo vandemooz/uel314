@@ -18,4 +18,4 @@ const getPlaceByParking = (req, res) => {
     
 }
 
-module.exports =  {getAll, getOne, createOne, updateOne, deleteOne}
+module.exports =  {getAll, getOne, createOne, updateOne, deleteOne, getPlaceByParking}
