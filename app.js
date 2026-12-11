@@ -6,7 +6,7 @@
 
 require('dotenv').config();
 const express = require('express');
-const routes = require('./routes/routes');
+const routes = require('./routes/indexRoutes.js');
 const app = express();
 
 app.use(express.json());
