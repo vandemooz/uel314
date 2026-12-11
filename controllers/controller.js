@@ -14,4 +14,8 @@ const deleteOne = (req, res) => {
     
 }
 
+const getPlaceByParking = (req, res) => {
+    
+}
+
 module.exports =  {getAll, getOne, createOne, updateOne, deleteOne}
