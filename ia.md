@@ -29,6 +29,6 @@ prompt : *Je viens de créer la connexion à ma bdd via sequelize et créer ma b
 Réponse : les deux méthodes produisent la même base vide, mais il est préférable de passer par Sequelize `npx sequelize-cli db:create`. Une création manuelle dans Workbench n'est consignée nulle part dans le code : quelqu'un qui clone le dépôt ne sait pas qu'il doit créer la base ni sous quel nom. Avec Sequelize, la création est reproductible et documentable. Chaque utilisateur aura toujours sa propre base locale, puisqu'elle n'est pas versionnée avec Git, mais sa création doit être décrite dans le projet.
 <br>Décision : j'ajoute plusieurs scripts dans package.json, copiés et adaptés depuis les propositions de l'IA :
 
-**start** : lance db:setup (création, migration et peuplement de la base) puis node app.js. Obligatoire pour respecter la consigne de rendu.
-**dev** : lance nodemon app.js pour redémarrer le serveur à chaque modification, sans toucher à la base.
+**start** : lance db:setup (création, migration et peuplement de la base) puis node app.js. Obligatoire pour respecter la consigne de rendu.<br>
+**dev** : lance nodemon app.js pour redémarrer le serveur à chaque modification, sans toucher à la base.<br>
 **db:create / db:migrate / db:seed / db:setup** : commandes `sequelize-cli` pour créer la base, les tables et les données, de façon reproductible.

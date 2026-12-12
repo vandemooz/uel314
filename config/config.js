@@ -8,6 +8,11 @@ module.exports = {
     host: process.env.DB_HOST,
     port: process.env.DB_PORT,
     dialect: 'mysql',
+    // Autorise Sequelize à récupérer la clé publique RSA du serveur MySQL
+    // Acceptable en local uniquement.
+    dialectOptions: {
+      allowPublicKeyRetrieval: true
+    }
   },
   test: {
     username: process.env.DB_USER,

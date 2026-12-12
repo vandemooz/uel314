@@ -11,6 +11,7 @@ module.exports = (sequelize, DataTypes) => {
      */
     static associate(models) {
       // define association here
+      Parking.hasMany(models.Place, { foreignKey: 'parkingId', as: 'places' });
     }
   }
   Parking.init({
