@@ -1,13 +1,13 @@
 const { Router } = require('express');
-const controller = require('../controllers/controller');
+const placeController = require('../controllers/placeController');
 
 const router = Router();
 
 //CRUD place de parkings
-router.get('/', controller.getAll);
-router.get('/:id', controller.getOne);
-router.post('/', controller.createOne);
-router.put('/:id', controller.updateOne);
-router.delete('/:id', controller.deleteOne);
+router.get('/', placeController.getAll);
+router.get('/:id', placeController.getOne);
+router.post('/', placeController.createOne);
+router.put('/:id', placeController.updateOne);
+router.delete('/:id', placeController.deleteOne);
 
 module.exports = router;
