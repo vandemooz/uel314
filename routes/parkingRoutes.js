@@ -11,6 +11,6 @@ router.put('/:id', parkingController.updateOne);
 router.delete('/:id', parkingController.deleteOne);
 
 //règle métier
-router.get('/parking/:id/place', parkingController.getPlaceByParking);
+router.get('/:id/place', parkingController.getPlaceByParking);
 
 module.exports = router;
